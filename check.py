@@ -160,6 +160,9 @@ def check_page_fields(slug, page, rep):
         rep.add(g, "поле", "в файле не объект {…}, а что-то другое")
         return
     need(page, ["title", "description"], "страница")
+    if (ROOT / 'templates' / 'pages' / f'{slug}.html').is_file() or slug == 'projects' or slug.startswith('projects-'):
+        # Approved HTML templates are validated after the build below.
+        return
     blocks = page.get("blocks")
     if not isinstance(blocks, list) or not blocks:
         rep.add(g, "поле", "страница: нет блоков (поле «blocks» отсутствует или пустое)")
@@ -919,6 +922,7 @@ class PageParser(HTMLParser):
             self.headings.append(self.head)
         if tag == "img":
             self.imgs.append({"src": a.get("src") or "", "alt": a.get("alt"), "zone": self._zone(),
+                              "decorative": a.get("alt") == "" and (a.get("role") == "presentation" or a.get("aria-hidden") == "true"),
                               "hero": "hero" in self.section.split(),
                               "doc": getattr(self, "shot_doc", False),
                               "portrait": "lu-aside" in getattr(self, "aside", "").split(),
@@ -1099,7 +1103,7 @@ def check_html(pages, rep):
                             report(im["zone"], "кадр", f"<img src=\"{src}\"> — снимок {w}×{h} ({ratio_name(w, h)}) "
                                                        f"в рамке {fname}: рамка обрежет {loss:.0%} {side} "
                                                        f"(строка {im['line']})")
-            if not (im["alt"] or "").strip():
+            if not (im["alt"] or "").strip() and not im.get('decorative'):
                 state = "без alt" if im["alt"] is None else "с пустым alt"
                 report(im["zone"], "картинки", f"<img src=\"{im['src']}\"> {state} — для поиска и для читалки "
                                                f"картинки нет (строка {im['line']})")

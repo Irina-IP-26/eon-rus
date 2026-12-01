@@ -8,6 +8,8 @@
 Запуск:  python3 build.py
 """
 import hashlib, json, html, pathlib, re, shutil, sys
+import unified
+import public_projects
 
 from seo import canonical_link, og_meta, origin, page_lastmod, page_url, sitemap_xml
 
@@ -662,6 +664,16 @@ BLOCK_SCRIPTS = {"calcgen": "calc-generator.js", "form": "form.js", "cases": "ca
 
 
 def render(page, site):
+    projects = public_projects.render(page, site)
+    if projects is not None:
+        return projects
+    approved = unified.approved(page, site)
+    if approved is not None:
+        return approved
+    return unified.render_info(page, site, BLOCKS)
+
+
+def render_legacy(page, site):
     body = []
     needed = []
     for b in page["blocks"]:
@@ -692,6 +704,11 @@ def render(page, site):
 
 def main():
     site = json.loads((CONTENT / "site.json").read_text(encoding="utf-8"))
+    # A clean output prevents removed private/test assets surviving a rebuild.
+    if DIST.resolve() != (ROOT.resolve() / 'dist'):
+        raise SystemExit('Unexpected build destination')
+    if DIST.exists():
+        shutil.rmtree(DIST)
     DIST.mkdir(exist_ok=True)
     # Копируем assets/ целиком, вместе с подпапками: фотографии лежат
     # в assets/img/. Плоское копирование падало на первой же папке,
@@ -702,6 +719,11 @@ def main():
         dst = DIST / f.relative_to(ASSETS)
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(f, dst)
+    for f in (ROOT / 'static').rglob('*'):
+        if f.is_file():
+            dst = DIST / f.relative_to(ROOT / 'static')
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(f, dst)
     built, entries = [], []
     for src in sorted(CONTENT.glob("*.json")):
         if src.name == "site.json":
