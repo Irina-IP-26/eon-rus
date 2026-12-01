@@ -77,7 +77,8 @@ header.top{--ink:#2C333D;--slate:#556376;--mist:#AAB1BB;--accent:#EB5E28;--accen
 .top .pill{font-size:14px;line-height:21.7px;font-weight:400;color:#fff}
 
 /* Align the header logo with the page content container. */
-.top .top-in{width:min(1240px,calc(100% - 80px));max-width:none;padding-inline:0;margin-inline:auto}
+.top .top-in{width:min(1160px,calc(100% - 80px));max-width:1160px;padding-inline:0;margin-inline:auto}
+@media(max-width:1100px){.top .top-in{width:calc(100% - 48px)}}
 @media(max-width:760px){.top .top-in{width:calc(100% - 36px)}}
 
 /* MAX and Telegram links and icons matched to the akb-eon.ru header. */

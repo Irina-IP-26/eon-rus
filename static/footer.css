@@ -1,8 +1,8 @@
 /* Footer content and columns from еон.рус; shared product-navigation blue. */
 footer.eon-footer{background:var(--blue,#556376);color:#fff;padding:56px 0 34px;font-size:14px;line-height:1.6}
-.eon-footer>.wrap{width:min(1160px,calc(100% - 80px));margin:auto}
-.eon-footer .f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px;padding-bottom:34px;border-bottom:1px solid #ffffff30}
-.eon-footer .f-top>div{min-width:0}
+.eon-footer>.wrap{width:min(1160px,calc(100% - 80px));max-width:1160px;margin:auto;padding-inline:0}
+.eon-footer .f-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;padding-bottom:34px;border-bottom:1px solid #ffffff30}
+.eon-footer .f-top>div{grid-column:span 3;min-width:0}
 .eon-footer .f-top h2{font-family:inherit;font-size:11px;font-weight:700;line-height:1.4;max-width:none;letter-spacing:.12em;text-transform:uppercase;color:#d6dce4;margin:0 0 14px}
 .eon-footer ul{list-style:none;padding:0;margin:0}
 .eon-footer li{margin-bottom:8px}
@@ -13,5 +13,7 @@ footer.eon-footer{background:var(--blue,#556376);color:#fff;padding:56px 0 34px;
 .eon-footer .f-about{color:#d6dce4;font-size:13.5px;line-height:1.6;max-width:42ch;margin:0}
 .eon-footer .f-hours{color:#d6dce4}
 .eon-footer .f-bot{display:flex;gap:18px;flex-wrap:wrap;padding-top:22px;color:#d6dce4;font-size:12.5px}
-@media(max-width:900px){.eon-footer .f-top{grid-template-columns:1fr 1fr}}
-@media(max-width:540px){.eon-footer>.wrap{width:calc(100% - 36px)}.eon-footer .f-top{grid-template-columns:1fr;gap:28px}}
+@media(max-width:1100px){.eon-footer>.wrap{width:calc(100% - 48px)}}
+@media(max-width:900px){.eon-footer .f-top>div{grid-column:span 6}}
+@media(max-width:760px){.eon-footer>.wrap{width:calc(100% - 36px)}}
+@media(max-width:540px){.eon-footer .f-top{gap:28px}.eon-footer .f-top>div{grid-column:1/-1}}
