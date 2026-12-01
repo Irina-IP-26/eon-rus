@@ -1,0 +1,7 @@
+/* Content treatments only; every grid and dimension comes from product-template.css. */
+#main.product-template .hero .product figure.lp-white-source>img{mix-blend-mode:multiply}
+.lp-text-link{font-size:14px;line-height:20px;margin-top:24px;color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.lp-questions{margin-top:0}
+.remaining-product .hp-blue .hp-number{color:var(--blue)}
+#main.remaining-product .hp-blue .hp-card h3{color:var(--ink)}
+#main.remaining-product .hp-blue .hp-orange h3{color:white}

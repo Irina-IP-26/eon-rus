@@ -37,6 +37,9 @@ jobs:
       - name: Собрать сайт
         run: python3 build.py
 
+      - name: Проверить публичную версию
+        run: python3 check_public.py
+
       - name: Подготовить доступ к серверу
         env:
           KEY: ${{ secrets.DEPLOY_KEY }}
