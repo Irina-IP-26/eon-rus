@@ -1,0 +1,189 @@
+@import url("forklift-decor.css?v=5");
+/* Imported AKB content, scoped to forklift; shared site type and colour tokens. */
+.akb-import{scroll-margin-top:90px}
+.akb-import-heading{margin-bottom:52px}
+.akb-import-heading h2{margin:0}
+.akb-heading-rail{display:grid;grid-template-columns:24% minmax(0,1fr);gap:36px}
+.akb-heading-rail .eyebrow{margin-top:8px}
+.akb-import p,.akb-import li{font-size:14px;line-height:20px}
+.akb-import h3{font-size:18px;line-height:25px;font-weight:500}
+.akb-import figure{margin:0}
+.akb-mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.akb-tile{position:relative;min-width:0;min-height:278px;border:1px solid var(--line);border-radius:20px;padding:20px;background:#fff;display:flex;flex-direction:column}
+.akb-tile h3{margin:0 48px 22px 0;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.akb-tile p{margin:auto 0 0;color:var(--muted)}
+.akb-tile-icon{position:absolute;right:20px;top:20px;width:44px;height:44px;padding:9px;border-radius:12px;background:var(--blue);display:flex;align-items:center;justify-content:center}
+.akb-tile-icon img{width:100%;height:100%;object-fit:contain}
+.akb-tile-photo{padding:18px;border:0;background:var(--product-section-background)}
+.akb-individual-mosaic .akb-tile-photo{background:#88929f}
+.akb-tile-photo>img{width:100%;height:100%;max-height:300px;object-fit:contain;align-self:center;margin:auto}
+.akb-short h3{margin:auto 0 0;padding:20px 0 0;border:0}
+.akb-short h3:before{content:'';display:block;width:54px;height:2px;background:var(--orange);margin-bottom:20px}
+.pos-a{grid-column:1;grid-row:1}.pos-b{grid-column:2;grid-row:1}.pos-c{grid-column:3;grid-row:1}.pos-d{grid-column:4;grid-row:1}
+.pos-e{grid-column:1;grid-row:2}.pos-f{grid-column:2;grid-row:2}.pos-g{grid-column:3;grid-row:2}.pos-h{grid-column:4;grid-row:2}.pos-gh{grid-column:3/span 2;grid-row:2}
+.akb-orange{background:var(--orange);color:#fff;border-color:transparent}
+.akb-orange h3,.akb-orange p{color:#fff}.akb-orange h3{border-color:#ffffff50}
+.akb-orange .akb-tile-icon{background:white}
+.akb-blue{background:var(--blue);border:0}.akb-blue h3,.akb-blue p{color:#fff}
+.akb-blue h3{margin:80px 0 24px;border:0}
+.akb-dark{background:var(--blue);color:#fff}
+.akb-dark h2,.akb-dark h3,.akb-dark p{color:#fff}
+.akb-dark .eyebrow{color:#d1d6df}
+.akb-award-grid{display:grid;grid-template-columns:calc((100% - 16px)/2) repeat(2,minmax(0,1fr));gap:16px}
+.akb-award-grid>div,.akb-award-medal{min-width:0;border-radius:20px;padding:20px}
+.akb-award-name{background:#616e80;display:flex;align-items:flex-end;min-height:278px}
+.akb-award-name h3{font-size:28px;line-height:1.35;font-weight:600;margin:0}
+.akb-award-medal{background:#333b47;display:flex;align-items:center;justify-content:center}
+.akb-award-medal img{width:100%;max-width:205px;height:205px;object-fit:contain}
+.akb-award-description{background:#465466;display:flex;flex-direction:column;justify-content:space-between}
+.akb-award-description h3{margin:0 0 30px;padding-bottom:16px;border-bottom:1px solid #ffffff35;font-size:16px;line-height:22px;font-weight:400}
+.akb-award-description p{margin:0;color:#d1d6df}
+.akb-choice-mosaic .akb-orange h3{margin:0;border:0;padding:0;font-size:16px;line-height:22px;font-weight:400}
+.akb-custom-grid{display:grid;grid-template-columns:1fr 1fr 2fr;gap:20px;align-items:stretch}
+.akb-custom-column{display:flex;flex-direction:column;gap:20px;min-width:0}
+.akb-custom-column:nth-child(2)>.akb-custom-callout:first-child{flex:1}
+.akb-custom-column>p{margin:0 0 40px}
+.akb-custom-callout{padding:24px;border-radius:20px;background:#ffffff18;font-size:14px;line-height:20px}
+.akb-custom-callout.akb-orange{background:var(--orange);margin-top:auto}
+.akb-custom-callout h3{margin:0}
+.akb-custom-callout.akb-light{background:#fff;color:var(--ink)}
+.akb-custom-photo{border-radius:20px;background:#aab1bb;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.akb-custom-photo img{width:100%;height:auto;display:block}
+.akb-light-section{background:var(--product-section-background)}
+.akb-solution-row{display:grid;grid-template-columns:24% minmax(0,1fr);gap:36px}
+.akb-solution-number{font-size:24px;color:var(--muted)}
+.akb-solution-row h3{font-size:24px;line-height:32px;margin:0 0 32px}
+.akb-solution-body{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.akb-solution-body ul{margin:0;padding-left:20px}
+.akb-solution-body li{margin-bottom:24px;color:var(--muted)}
+.akb-import li::marker{color:var(--orange)}
+.akb-solution-photo{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:24px;border-radius:20px;background:var(--product-section-background);align-items:start}
+.akb-solution-photo img{width:100%;height:280px;object-fit:contain}
+.akb-solution-photo figure:first-child{padding-top:28px}
+.akb-solution-photo figcaption{font-size:14px;text-align:center;margin-top:16px;color:var(--ink)}
+.akb-solution-continuation{border-top:1px solid var(--line);margin-top:48px;padding-top:48px;scroll-margin-top:100px}
+.akb-solution-row>div{min-width:0}
+.akb-monitoring-list{display:grid;gap:32px}
+.akb-monitoring-row,.akb-housing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.akb-monitoring-row h4,.akb-housing-grid h4{font-size:16px;line-height:22px;font-weight:500;margin:0 0 20px}
+.akb-monitoring-row ul,.akb-housing-grid>ul{padding-left:20px;margin:0}
+.akb-monitoring-row li{margin:0 0 16px;color:var(--muted)}
+.akb-monitoring-row li:last-child,.akb-housing-grid li:last-child{margin-bottom:0}
+.akb-monitoring-reverse>div{grid-column:2;grid-row:1}
+.akb-monitoring-reverse>figure{grid-column:1;grid-row:1}
+.akb-engineering-image{position:relative;border-radius:20px;overflow:hidden;background:var(--product-section-background)}
+.akb-engineering-image>img{display:block;width:100%;height:auto;aspect-ratio:422/206;object-fit:cover}
+.akb-engineering-lightning::after{content:"";position:absolute;right:24px;top:20px;width:31px;height:34px;background:url("assets/decor-solutions-lightning.svg") center/contain no-repeat;pointer-events:none}
+.akb-housing-grid li{margin:0 0 28px}
+.akb-housing-grid li h4{margin-bottom:8px}
+.akb-housing-grid p{margin:0;color:var(--muted)}
+.akb-housing-image>img{aspect-ratio:422/308}
+.akb-quality-card{margin-top:16px;padding:20px;border-radius:20px;background:var(--blue)}
+.akb-quality-card h4{color:#fff;margin-bottom:8px}
+.akb-quality-card p{color:#fff}
+@media(max-width:600px){
+ .akb-monitoring-row,.akb-housing-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+ .akb-monitoring-reverse>div,.akb-monitoring-reverse>figure{grid-column:auto;grid-row:auto}
+ .akb-solution-continuation{margin-top:32px;padding-top:32px}
+ .akb-monitoring-list{gap:36px}
+}
+.akb-brands-rows{display:grid;gap:32px;margin:50px 0}
+.akb-brand-row{--brand-gap:40px;min-width:0;overflow:hidden;padding:12px 0}
+.akb-brand-track{display:flex;width:max-content;animation:akb-brands-marquee var(--brand-duration,26s) linear infinite}
+.akb-brand-group{display:flex;gap:var(--brand-gap);align-items:center;flex:none;padding-right:var(--brand-gap)}
+.akb-brand-row:nth-child(2) .akb-brand-track{animation-direction:reverse}
+@keyframes akb-brands-marquee{to{transform:translateX(-50%)}}
+@media(max-width:600px){.akb-brand-row{--brand-gap:28px}}
+@media(prefers-reduced-motion:reduce){.akb-brand-track{animation:none;width:100%}.akb-brand-group{width:100%;flex-wrap:wrap;padding-right:0;justify-content:center}.akb-brand-group[aria-hidden]{display:none}}
+.akb-brand-row img{width:150px;height:56px;flex:0 0 150px;object-fit:contain}
+.akb-brand-cta{margin-left:calc(24% + 36px)}
+.akb-costs-subtitle{font-size:18px!important;line-height:25px!important;margin:-16px 0 40px}
+.akb-costs-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.akb-costs-results{display:flex;flex-direction:column;gap:16px;min-width:0}
+.akb-costs-story{display:grid;gap:20px}
+.akb-costs-card{position:relative;background:var(--product-section-background);padding:28px;border-radius:20px}
+.akb-costs-card h3{margin:0 50px 20px 0}
+.akb-costs-card p{margin:0;color:var(--muted)}
+.akb-costs-card ul{padding-left:20px;margin:18px 0 0}.akb-costs-card li{margin:0 0 12px;color:var(--muted)}
+.akb-costs-card .akb-tile-icon{background:#dfe2e6}
+.akb-costs-table{border-radius:20px;background:var(--blue);color:#fff;padding:28px;min-width:0}
+.akb-costs-table h3{font-size:28px;line-height:1.35;color:white;margin:0 0 24px}
+.akb-costs-table table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;line-height:20px}
+.akb-costs-table th,.akb-costs-table td{padding:16px 8px;border:0;font-weight:400;color:#fff;vertical-align:top}
+.akb-costs-table th:first-child{width:60%;text-align:left;padding-left:0;color:#d1d6df}
+.akb-costs-table td{text-align:center}.akb-costs-table thead th{font-weight:600}
+.akb-costs-table tbody tr:last-child>*{border-top:1px solid #ffffff40;font-weight:600}
+.akb-costs-balance{position:relative;overflow:hidden;flex:1;min-height:290px;display:flex;gap:16px;align-items:flex-end;justify-content:space-between;padding:24px;border-radius:20px;background:var(--orange);color:#fff}
+.akb-costs-balance span{font-size:28px;line-height:1.25;font-weight:600}
+.akb-costs-balance strong{font-size:46px;line-height:1.15;white-space:nowrap;letter-spacing:-.035em}
+@media(max-width:1100px){.akb-costs-balance span{font-size:24px}.akb-costs-balance strong{font-size:36px}}
+@media(max-width:600px){.akb-costs-balance{min-height:240px;padding:22px}.akb-costs-balance span{font-size:20px}.akb-costs-balance strong{font-size:32px}}
+.akb-costs-batteries{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}.akb-costs-batteries img{width:100%;height:150px;object-fit:contain}
+.akb-support-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.akb-support-card{position:relative;display:flex;flex-direction:column;min-width:0;min-height:350px;padding:24px;border:1px solid var(--line);border-radius:20px;background:#fff}
+.akb-support-card-top{height:64px;margin-bottom:28px}
+.akb-support-card .support-number{display:block;margin:0;font-size:36px;line-height:44px;font-weight:600;color:var(--orange)}
+.akb-support-card .akb-tile-icon{top:20px;right:20px}
+.akb-support-card .akb-tile-icon img{filter:brightness(0) invert(1)}
+.akb-support-card h3{font-size:18px;line-height:25px;font-weight:500;margin:0;min-height:72px}
+.akb-support-card h3::before{content:"";display:block;width:80px;height:2px;margin-bottom:20px;background:var(--orange)}
+.akb-support-card p{font-size:16px;line-height:23px;color:var(--muted);margin:16px 0 24px}
+.akb-support-card .text-link{align-self:flex-start;margin-top:auto;font-size:14px;line-height:21px}
+@media(max-width:900px){.akb-support-grid{grid-template-columns:1fr}.akb-support-card{min-height:280px}.akb-support-card h3{min-height:0}.akb-support-card-top{height:44px;margin-bottom:24px}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.akb-cert-controls{display:flex;gap:10px;margin-bottom:24px}
+.akb-cert-controls button{border:1px solid var(--line);border-radius:50%;width:40px;height:40px;background:#fff;font:24px Manrope,sans-serif;color:var(--ink);cursor:pointer}
+.akb-cert-controls button:hover{border-color:var(--orange)}
+.akb-cert-controls button:disabled{opacity:.4;cursor:default}
+.akb-certificates-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:0;cursor:grab;user-select:none;-webkit-user-select:none}
+.akb-certificate{flex:0 0 calc((100% - 60px)/4);min-width:0;scroll-snap-align:start;text-decoration:none}
+.akb-certificate-photo{display:block;border-radius:20px;padding:32px;background:white;border:1px solid var(--line)}
+.akb-certificate-caption{display:flex;align-items:center;justify-content:center;min-height:68px;margin-top:16px;padding:14px 20px;border-radius:20px;background:var(--blue);color:#fff;font-size:12px;line-height:17px;font-weight:500;text-align:center}
+.akb-certificate img{width:100%;height:300px;object-fit:contain;display:block}
+@media(max-width:1100px){.akb-mosaic{gap:16px}.akb-tile{padding:20px}.akb-tile h3{margin-right:0;padding-top:48px}.akb-short h3{padding-top:20px}.akb-tile-icon{right:16px;top:16px}.akb-custom-grid{grid-template-columns:1fr 1fr}.akb-custom-photo{grid-column:1/-1;max-height:520px}.akb-custom-photo img{max-width:550px}.akb-award-grid{grid-template-columns:2fr 1fr 1fr}.akb-award-grid>div,.akb-award-medal{padding:20px}}
+@media(max-width:900px){.akb-heading-rail,.akb-solution-row{grid-template-columns:1fr;gap:20px}.akb-import-heading{margin-bottom:36px}.akb-mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}.akb-mosaic>*{grid-column:auto;grid-row:auto}.akb-mosaic>.pos-gh{grid-column:1/-1}.akb-brand-cta{margin-left:0}.akb-award-grid{grid-template-columns:1fr 1fr}.akb-award-name{grid-column:1/-1;min-height:160px}.akb-costs-grid{grid-template-columns:1fr}.akb-certificate{flex-basis:calc((100% - 20px)/2)}}
+@media(max-width:600px){.akb-mosaic,.akb-custom-grid,.akb-solution-body{grid-template-columns:1fr}.akb-mosaic>.pos-gh,.akb-custom-photo{grid-column:auto}.akb-tile{min-height:240px}.akb-tile-photo{height:280px}.akb-tile h3{padding-top:0;margin-right:52px}.akb-short h3{padding-top:60px;margin-right:0}.akb-choice-mosaic .akb-orange h3{margin-right:0}.akb-award-grid{grid-template-columns:1fr}.akb-award-name{grid-column:auto}.akb-award-description{min-height:200px}.akb-custom-column>p{margin-bottom:0}.akb-solution-row h3{font-size:20px;line-height:28px}.akb-solution-photo img{height:220px}.akb-costs-card,.akb-costs-table{padding:22px}.akb-costs-table h3{font-size:24px}.akb-costs-table th,.akb-costs-table td{font-size:12px;padding:12px 4px}.akb-costs-table th:first-child{width:55%}.akb-costs-balance{flex-wrap:wrap}.akb-certificate{flex-basis:85%}.akb-certificate-photo{padding:24px}.akb-brand-row{gap:28px}.akb-import-heading h2{overflow-wrap:break-word}}
+
+.akb-costs-table thead th:not(:first-child),.akb-costs-table td{width:20%}
+@media(max-width:600px){.akb-costs-table thead th:not(:first-child),.akb-costs-table td{width:22.5%}}
+
+/* Page-wide type follows the approved first screen; other product pages are untouched. */
+#main h2{font-family:Manrope,Arial,sans-serif;font-size:36px;line-height:1.25;font-weight:700;letter-spacing:normal;text-transform:uppercase;color:var(--ink);min-width:0;overflow-wrap:anywhere}
+#main :is(h1,h2) .akb-heading-accent{color:#aab1bb}
+/* Source heading colours on dark surfaces; retain the unified heading typography. */
+#main :is(.akb-dark,.akb-blue,.akb-costs-table,.project-section) :is(h1,h2,h3){color:#fff}
+#main .akb-dark .akb-heading-accent{color:#aab1bb}
+#main .akb-dark .akb-light :is(h1,h2,h3){color:var(--ink)}
+#main .eyebrow{font-family:Manrope,Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--orange)}
+#main .wrap{max-width:1160px}
+@media(max-width:900px){.akb-heading-rail,.akb-solution-row,.akb-results-layout{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:901px){
+ .akb-heading-rail,.akb-solution-row,.akb-results-layout{grid-template-columns:calc((100% - 48px)/4) minmax(0,1fr);gap:16px}
+ .akb-brand-cta{margin-left:calc((100% - 48px)/4 + 16px)}
+ /* Photos must fit the grid cell, never determine the height of both mosaic rows. */
+ .akb-tile-photo>img{position:absolute;inset:18px;width:calc(100% - 36px);height:calc(100% - 36px);max-height:none;margin:0}
+ .akb-individual-mosaic>.akb-blue h3{margin-top:140px;margin-bottom:18px;padding:0}
+}
+
+/* Light section background; product photos use a separate, darker surface. */
+#akb-benefits{background:var(--product-section-background)}
+
+#akb-costs{background:#fff}
+
+#akb-brands{background:var(--product-section-background)}
+#akb-certificates{background:#fff}
+
+#support.akb-support{background:var(--product-section-background)}
+
+.akb-certificates-track::-webkit-scrollbar{display:none}
+.akb-certificates-track .akb-certificate{cursor:inherit}
+.akb-certificates-track.is-dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.akb-certificates-track img{-webkit-user-drag:none}
+
+/* Separate the product photo surface from the light section background. */
+:root{--product-photo-background:#dfe1e4}
+#main .hero .product figure,
+#main .akb-tile-photo,
+#main .akb-custom-photo,
+#main .akb-solution-photo,
+#main .akb-engineering-image{background:var(--product-photo-background)}

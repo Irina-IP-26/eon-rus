@@ -1,0 +1,14 @@
+.public-projects .works-sidebar nav{display:grid;gap:14px}
+.public-projects .works-sidebar h2{margin-bottom:6px}
+.public-projects .works-sidebar a{font-size:15px;line-height:24px;color:var(--ink)}
+.public-projects .works-sidebar a:hover{color:var(--orange)}
+.public-projects .project-card h2{font-size:18px;line-height:26px;text-transform:none;letter-spacing:normal;margin:0;font-weight:600}
+.public-projects .project-task{margin-top:20px}
+.public-project-details{margin-top:auto;border-top:1px solid var(--line);padding-top:16px;font-size:14px;line-height:22px}
+.public-project-details summary{cursor:pointer;color:var(--blue)}
+.public-project-details summary:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+.public-project-details p{margin:16px 0}
+.public-project-details dl{margin:16px 0 0}
+.public-project-details dl>div+div{margin-top:14px}
+.public-project-details dt{color:var(--works-muted);font-size:13px}
+.public-project-details dd{margin:4px 0 0}

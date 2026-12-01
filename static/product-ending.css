@@ -1,0 +1,44 @@
+/* Shared certificates and support for all product description pages. */
+.product-ending{scroll-margin-top:90px}
+.product-ending>.wrap{max-width:1160px}
+.product-ending .akb-import-heading{margin-bottom:52px}
+.product-ending .akb-import-heading h2{margin:0}
+.product-ending .akb-heading-rail{display:grid;grid-template-columns:calc((100% - 48px)/4) minmax(0,1fr);gap:16px}
+.product-ending .akb-heading-rail .eyebrow{margin-top:8px}
+#main .product-ending h2{font-family:Manrope,Arial,sans-serif;font-size:36px;line-height:1.25;font-weight:700;letter-spacing:normal;text-transform:uppercase;color:var(--ink);min-width:0;overflow-wrap:anywhere}
+#main .product-ending h2 .akb-heading-accent{color:#aab1bb}
+#main .product-ending .eyebrow{font-family:Manrope,Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--orange)}
+.product-ending .eyebrow::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px 2px 0;border-radius:50%;background:var(--orange)}
+.product-ending .akb-tile-icon{position:absolute;right:20px;top:20px;width:44px;height:44px;padding:9px;border-radius:12px;background:var(--blue);display:flex;align-items:center;justify-content:center}
+.product-ending .akb-tile-icon img{width:100%;height:100%;object-fit:contain}
+.akb-support-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.akb-support-card{position:relative;display:flex;flex-direction:column;min-width:0;min-height:350px;padding:24px;border:1px solid var(--line);border-radius:20px;background:#fff}
+.akb-support-card-top{height:64px;margin-bottom:28px}
+.akb-support-card .support-number{display:block;margin:0;font-size:36px;line-height:44px;font-weight:600;color:var(--orange)}
+.akb-support-card .akb-tile-icon{top:20px;right:20px}
+.akb-support-card .akb-tile-icon img{filter:brightness(0) invert(1)}
+.akb-support-card h3{font-size:18px;line-height:25px;font-weight:500;margin:0;min-height:72px}
+.akb-support-card h3::before{content:"";display:block;width:80px;height:2px;margin-bottom:20px;background:var(--orange)}
+.akb-support-card p{font-size:16px;line-height:23px;color:var(--muted);margin:16px 0 24px}
+.akb-support-card .text-link{align-self:flex-start;margin-top:auto;font-size:14px;line-height:21px}
+@media(max-width:900px){.akb-support-grid{grid-template-columns:1fr}.akb-support-card{min-height:280px}.akb-support-card h3{min-height:0}.akb-support-card-top{height:44px;margin-bottom:24px}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.akb-cert-controls{display:flex;gap:10px;margin-bottom:24px}
+.akb-cert-controls button{border:1px solid var(--line);border-radius:50%;width:40px;height:40px;background:#fff;font:24px Manrope,sans-serif;color:var(--ink);cursor:pointer}
+.akb-cert-controls button:hover{border-color:var(--orange)}
+.akb-cert-controls button:disabled{opacity:.4;cursor:default}
+.akb-certificates-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:0;cursor:grab;user-select:none;-webkit-user-select:none}
+.akb-certificate{flex:0 0 calc((100% - 60px)/4);min-width:0;scroll-snap-align:start;text-decoration:none}
+.akb-certificate-photo{display:block;border-radius:20px;padding:32px;background:white;border:1px solid var(--line)}
+.akb-certificate-caption{display:flex;align-items:center;justify-content:center;min-height:68px;margin-top:16px;padding:14px 20px;border-radius:20px;background:var(--blue);color:#fff;font-size:12px;line-height:17px;font-weight:500;text-align:center}
+.akb-certificate img{width:100%;height:300px;object-fit:contain;display:block}
+
+#akb-certificates.product-ending{background:#fff}
+#support.product-ending{background:var(--product-section-background)}
+.product-ending .akb-certificates-track{border:0}
+.akb-certificates-track::-webkit-scrollbar{display:none}
+.akb-certificates-track .akb-certificate{cursor:inherit}
+.akb-certificates-track.is-dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.akb-certificates-track img{-webkit-user-drag:none}
+@media(max-width:900px){.product-ending .akb-heading-rail{grid-template-columns:1fr;gap:20px}.product-ending .akb-import-heading{margin-bottom:36px}.akb-certificate{flex-basis:calc((100% - 20px)/2)}}
+@media(max-width:600px){.akb-certificate{flex-basis:85%}.akb-certificate-photo{padding:24px}}
